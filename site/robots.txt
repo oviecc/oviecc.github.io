@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /assets/js/cv.js
+Disallow: /cv.pdf

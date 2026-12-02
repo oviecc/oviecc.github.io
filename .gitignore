@@ -1,0 +1,5 @@
+# Built by scripts/build-cv.sh (CI builds it on every push)
+site/cv.pdf
+
+# Article drafts: kept local, never committed (the repo is public)
+drafts/
