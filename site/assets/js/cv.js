@@ -3,12 +3,17 @@
 // Edit CV-only text here; website text lives in site/index.html. cv.pdf is rebuilt on every push.
 (function () {
   var cv = {
-    title: `
-      <p class="hero-print-title print-only">Senior Product Engineer</p>
-`,
     bio: `
       <p class="hero-bio print-only">
-        Over ten years designing and scaling distributed systems. Builds high-throughput, fault-tolerant, event-driven platforms serving millions of customers across fintech and telecoms. Works AI-native. Uses agentic systems and LLM-powered workflows to design and build software. Leads teams and sets technical direction. Owns products end to end, from architecture to production.
+        I build resilient systems people depend on.
+        Over ten years designing and scaling distributed systems across fintech and telecoms.
+        Payment rails, mobile money and network infrastructure serving millions of customers.
+        I lead teams, set technical direction and own products from architecture to production.
+        I build AI-native, using agentic systems and LLM-powered workflows.
+      </p>
+      <p class="hero-bio print-only">
+        Open to Senior or Staff Software / Product Engineer roles — remote or relocation.
+        Focus: distributed systems, payments, identity and access management, and AI-native engineering.
       </p>
 `,
     experience: `
@@ -19,24 +24,24 @@
       <div class="work-entry print-only">
         <div class="work-meta">
           <span class="work-company">Moniepoint</span>
-          <span class="work-period">2024 – Present</span>
+          <span class="work-period">Oct 2024 – Dec 2026</span>
         </div>
         <div class="sub-role">
           <div class="work-meta">
-            <span class="sub-role-title">Senior Product Engineer · Nigeria · Remote</span>
-            <span class="work-period">2026 – Present</span>
+            <span class="sub-role-title">Senior Software Engineer · Nigeria · Remote</span>
+            <span class="work-period">Apr 2026 – Dec 2026</span>
           </div>
           <p class="work-desc">
-            Building identity and access products that power global services and millions of customers. Technical lead and primary engineer for core authorisation platforms spanning three countries. Built AI-native with agentic engineering, from design to production. gRPC, Cloud Spanner and multi-tier caching. Validated at thousands of requests per second with single-digit-millisecond p99. Set organisation-wide engineering standards, including an approved platform RFC and an observability guide adopted across all Java services.
+            As product engineer and technical lead, I built authorisation platforms serving millions of customers across three countries. These platforms processed thousands of requests per second with single-digit ms p99 latency. Built AI-native, from design to production. I helped establish organisation-wide engineering standards through platform RFCs and an observability guide adopted across all Java services.
           </p>
         </div>
         <div class="sub-role">
           <div class="work-meta">
             <span class="sub-role-title">Senior Software Engineer (Monieworld) · United Kingdom · Remote</span>
-            <span class="work-period">2024 – 2026</span>
+            <span class="work-period">Oct 2024 – Apr 2026</span>
           </div>
           <p class="work-desc">
-            Built Monieworld, a cross-border fintech app, owning onboarding, KYC and AML (with identity-verification and screening providers), referrals and gamification, and ongoing monitoring. Re-architected background jobs for ~10x throughput.
+            I owned onboarding, KYC, AML and referrals for Monieworld, a cross-border fintech app. I integrated identity verification and screening providers and built gamification and ongoing monitoring features. I redesigned background jobs for ~10x throughput.
           </p>
         </div>
       </div>
@@ -44,7 +49,7 @@
       <div class="work-entry">
         <div class="work-meta">
           <span class="work-company">Airtel Africa Digital Labs</span>
-          <span class="work-period">2024</span>
+          <span class="work-period">Apr 2024 – Sep 2024</span>
         </div>
         <div class="work-role">Senior Software Engineer · Nigeria · Hybrid</div>
         <p class="work-desc">
@@ -55,7 +60,7 @@
       <div class="work-entry">
         <div class="work-meta">
           <span class="work-company">Interswitch</span>
-          <span class="work-period">2021 – 2024</span>
+          <span class="work-period">Oct 2021 – Mar 2024</span>
         </div>
         <div class="work-role">Software Engineer · Nigeria · On-site</div>
         <p class="work-desc">
@@ -66,7 +71,7 @@
       <div class="work-entry">
         <div class="work-meta">
           <span class="work-company">Fidelity Bank</span>
-          <span class="work-period">2021</span>
+          <span class="work-period">Apr 2021 – Sep 2021</span>
         </div>
         <div class="work-role">Robotic Process Automation Developer · Nigeria · On-site</div>
         <p class="work-desc">
@@ -77,18 +82,18 @@
       <div class="work-entry">
         <div class="work-meta">
           <span class="work-company">VDT Communications</span>
-          <span class="work-period">2017 – 2021</span>
+          <span class="work-period">Jan 2017 – Mar 2021</span>
         </div>
         <div class="work-role">Software Engineer · Nigeria · On-site</div>
         <p class="work-desc">
-          Founding engineer and team lead for SME Empower. Built the networking library, network-level APIs, billing engine, recharge pipeline and CRM from zero. Saved 100% of the budgeted cost of equivalent software (Excellence Award, 2018). Cut mean time to repair by 50% and kept service availability above 98%. Ran knowledge-sharing sessions for 200+ staff.
+          Founding engineer and team lead for SME Empower. Built the networking library, network-level APIs, billing engine, recharge pipeline and CRM from zero. Eliminated the need for third-party software procurement by building the platform in-house. Received the Excellence Award in 2018. Cut mean time to repair by 50% and kept service availability above 98%. Ran knowledge-sharing sessions for 200+ staff.
         </p>
       </div>
 
       <div class="work-entry">
         <div class="work-meta">
           <span class="work-company">Ogun State Property &amp; Investment Corp · NYSC</span>
-          <span class="work-period">2015 – 2016</span>
+          <span class="work-period">Jul 2015 – Dec 2016</span>
         </div>
         <div class="work-role">Software Developer · Nigeria · On-site</div>
         <p class="work-desc">
@@ -104,13 +109,13 @@
       <h2 class="section-label">Competencies</h2>
       <div class="comp-rows">
         <div class="comp-row"><span class="comp-cat">Languages</span><span class="comp-list">Java (Spring Boot, WebFlux, Vert.x) · TypeScript / JavaScript · Python</span></div>
-        <div class="comp-row"><span class="comp-cat">Architecture</span><span class="comp-list">Distributed Systems · Microservices · Reactive Systems · System Design · API Design (REST, gRPC) · Resilience Patterns · Offline-First</span></div>
+        <div class="comp-row"><span class="comp-cat">Architecture</span><span class="comp-list">Distributed Systems · Microservices · Reactive Systems · System Design · API Design (REST, gRPC) · Resilience Patterns · Multi-tier Caching · Offline-First</span></div>
         <div class="comp-row"><span class="comp-cat">Data &amp; Messaging</span><span class="comp-list">PostgreSQL · Cloud Spanner · MongoDB · Redis · Bigtable · Kafka · RabbitMQ</span></div>
         <div class="comp-row"><span class="comp-cat">Mobile</span><span class="comp-list">React Native · Expo</span></div>
         <div class="comp-row"><span class="comp-cat">Security &amp; Identity</span><span class="comp-list">Identity and Access Management · Authentication · Authorisation · End-to-End Encryption · Row-Level Security</span></div>
         <div class="comp-row"><span class="comp-cat">Cloud &amp; Operations</span><span class="comp-list">GCP · Azure · Supabase · Kubernetes (GKE) · Docker · CI/CD · Monitoring and Observability (Datadog, OpenTelemetry)</span></div>
         <div class="comp-row"><span class="comp-cat">Leadership</span><span class="comp-list">Technical Leadership &amp; Direction · Mentoring</span></div>
-        <div class="comp-row"><span class="comp-cat">AI Engineering</span><span class="comp-list">AI-Native Engineering · Agentic Systems · LLM-Powered Workflows · Claude Code · Harness Engineering · Context Engineering · Spec-Driven Development · Multi-Agent Orchestration</span></div>
+        <div class="comp-row"><span class="comp-cat">AI Engineering</span><span class="comp-list">AI-Native Engineering · Agentic Systems · LLM-Powered Workflows · Harness Engineering · Context Engineering · Multi-Agent Orchestration</span></div>
       </div>
     </div>
 `
