@@ -62,7 +62,7 @@
           <span class="work-company">Interswitch</span>
           <span class="work-period">Oct 2021 – Mar 2024</span>
         </div>
-        <div class="work-role">Software Engineer · Nigeria · On-site</div>
+        <div class="work-role">Software Engineer · Nigeria · Hybrid</div>
         <p class="work-desc">
           Owned core engineering on the Transfer Service, which moves money between Nigeria's banks and fintechs, processing millions of transactions monthly. Improved processing speed by 40% and cut resource usage by 30% while maintaining over 99% uptime.
         </p>
